@@ -1,0 +1,27 @@
+# Node dependencies (anywhere)
+node_modules/
+**/node_modules/
+
+# VS Code (anywhere)
+.vscode/
+**/.vscode/
+
+# Build outputs
+build/
+dist/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+.vscode/
+**/.vscode/

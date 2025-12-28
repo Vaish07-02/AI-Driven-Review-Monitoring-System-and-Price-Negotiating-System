@@ -1,0 +1,19 @@
+# Ignore VS Code settings anywhere
+.vscode/
+**/.vscode/
+
+# Ignore node dependencies anywhere
+node_modules/
+**/node_modules/
+
+# Build folders
+build/
+dist/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-error.log*
