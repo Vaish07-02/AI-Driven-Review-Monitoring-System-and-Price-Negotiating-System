@@ -1,0 +1,23 @@
+# Secrets
+.env
+*.env
+
+# Datasets
+Dataset/
+*.csv
+
+# Browser / cookies / debug
+cookies.json
+amazon_cookies.json
+amazon_debug.html
+debug_page.html
+
+# Python cache
+__pycache__/
+*.pyc
+*.npy
+.venv/
+
+# Node
+node_modules/
+package-lock.json
